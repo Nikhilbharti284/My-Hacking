@@ -1,0 +1,1 @@
+curl --socks5 IP:PORT --connect-timeout 5 -s https://www.coinhako.com -o /dev/null -w "%{http_code}\n"
